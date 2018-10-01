@@ -85,4 +85,41 @@ ABI: https://github.com/ethereum-alarm-clock/ethereum-alarm-clock/blob/4955bb490
 Address: 
 * BlockScheduler - https://github.com/ethereum-alarm-clock/ethereum-alarm-clock/blob/4955bb490c45e4aa9d5cecf44c8793710c3bee23/networks/1.0.0-rc.1/mainnet/mainnet.info#L2
 * TimestampScheduler - https://github.com/ethereum-alarm-clock/ethereum-alarm-clock/blob/4955bb490c45e4aa9d5cecf44c8793710c3bee23/networks/1.0.0-rc.1/mainnet/mainnet.info#L13
-     
+
+### Scheduling
+
+The protocol exposes 2 separate schedulers that can be used to schedule transactions.
+* `BlockScheduler` - where time units are represented in blocks
+* `TimestampScheduler` - where time units are represented in seconds (timestamps)
+
+`schedule`
+
+Main function for scheduling, take a look on [definitions](#Definitions) for parameters description.
+
+```
+/**
+     * @dev Schedules a new TransactionRequest using the 'full' parameters.
+     * @param _toAddress The address destination of the transaction.
+     * @param _callData The bytecode that will be included with the transaction.
+     * @param _uintArgs [0] callGas
+     * @param _uintArgs [1] callValue
+     * @param _uintArgs [2] windowSize
+     * @param _uintArgs [3] windowStart
+     * @param _uintArgs [4] gasPrice
+     * @param _uintArgs [5] fee
+     * @param _uintArgs [6] bounty
+     * @param _uintArgs [7] requiredDeposit
+     * @return The address of the new TransactionRequest.   
+     */ 
+    function schedule (
+        address   _toAddress,
+        bytes     _callData,
+        uint[8]   _uintArgs
+    )
+        public payable returns (address newRequest) {}
+
+```
+
+Address: 
+* BlockScheduler - https://github.com/ethereum-alarm-clock/ethereum-alarm-clock/blob/4955bb490c45e4aa9d5cecf44c8793710c3bee23/networks/1.0.0-rc.1/mainnet/mainnet.info#L2
+* TimestampScheduler - https://github.com/ethereum-alarm-clock/ethereum-alarm-clock/blob/4955bb490c45e4aa9d5cecf44c8793710c3bee23/networks/1.0.0-rc.1/mainnet/mainnet.info#L13
