@@ -1,4 +1,4 @@
-# Wallet integration
+# SDK
 ## Introduction
 Ethereum Alarm Clock is a permission-less scheduling protocol that can be implemented by any wallet vendor. The interaction with the protocol is conducted via the publicly available [ABI definitions](https://github.com/ethereum-alarm-clock/ethereum-alarm-clock/tree/master/build/contracts). Since the Ethereum Alarm Clock protocol is built using Ethereum Smart Contracts, it can be used by any web3 compatible library for e.g [web3.js](https://github.com/ethereum/web3.js/).
 
