@@ -8,8 +8,22 @@ The minimal integration consist requires use of 3 functions and is focused only 
 
 ### Definitions
 
-* `toAddress` - [address] - destination address for scheduled transaction
-* `callData`  - [bytes]   - 
+* `toAddress`   - [address] - The address destination of the transaction.
+* `callData`    - [bytes]   - (optional) The bytecode that will be included with the transaction.
+* `callGas`     - [uint256] - The amount of gas to be used when calling destination address.
+* `callValue`   - [uint256] - The value of ether to be sent with the transaction.
+* `windowSize`  - [uint256] - The size of the execution window of the transaction.
+* `windowStart` - [uint256] - The (block or timestamp) of when the execution window starts.
+* `gasPrice`    - [uint256] - The minimal gasPrice which will be used to execute this transaction.
+* `fee`         - [uint256] - The fee attached to this transaction.
+* `bounty`      - [uint256] - The bounty attached to this transaction.
+* `requiredDeposit` - [uint256] - The deposit required to claim this transaction.
+
+(Validation only)
+* `claimWindowSize` - [uint256] - The size of the claiming window. Default: 255 blocks or 60 minutes
+* `freezePeriod`    - [uint256] - The size of the freeze window before execution. Default: 10 blocks or 3 minutes
+* `reservedWindowSize` - [uint256] - The size of the exclusive execution window for claimed transaction. Default: 16 blocks or 5 minutes.
+* `temporalUnit` - [uint256] - (1: block, 2: timestamp)
 
 ### Validation
 
@@ -44,11 +58,31 @@ function validateRequestParams(
         uint[12]    _uintArgs,
         uint        _endowment
     )
-        public view returns (bool[6])
+        public view returns (bool[6]) {}
 ```
 
 ABI: https://github.com/ethereum-alarm-clock/ethereum-alarm-clock/blob/4955bb490c45e4aa9d5cecf44c8793710c3bee23/build/contracts/RequestFactory.json#L3-L346
 
 Address: https://github.com/ethereum-alarm-clock/ethereum-alarm-clock/blob/4955bb490c45e4aa9d5cecf44c8793710c3bee23/networks/1.0.0-rc.1/mainnet/mainnet.info#L8
 
+* `computeEndowment`
+
+This function will return the amount of wei that is required to be sent when using `schedule` function.
+
+```
+function computeEndowment(
+        uint _bounty,
+        uint _fee,
+        uint _callGas,
+        uint _callValue,
+        uint _gasPrice
+    )
+        public view returns (uint) {}
+```
+
+ABI: https://github.com/ethereum-alarm-clock/ethereum-alarm-clock/blob/4955bb490c45e4aa9d5cecf44c8793710c3bee23/build/contracts/BlockScheduler.json#L3-L140
+
+Address: 
+* BlockScheduler - https://github.com/ethereum-alarm-clock/ethereum-alarm-clock/blob/4955bb490c45e4aa9d5cecf44c8793710c3bee23/networks/1.0.0-rc.1/mainnet/mainnet.info#L2
+* TimestampScheduler - https://github.com/ethereum-alarm-clock/ethereum-alarm-clock/blob/4955bb490c45e4aa9d5cecf44c8793710c3bee23/networks/1.0.0-rc.1/mainnet/mainnet.info#L13
      
