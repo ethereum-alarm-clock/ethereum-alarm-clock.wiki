@@ -123,3 +123,7 @@ Main function for scheduling, take a look on [definitions](#Definitions) for par
 Address: 
 * BlockScheduler - https://github.com/ethereum-alarm-clock/ethereum-alarm-clock/blob/4955bb490c45e4aa9d5cecf44c8793710c3bee23/networks/1.0.0-rc.1/mainnet/mainnet.info#L2
 * TimestampScheduler - https://github.com/ethereum-alarm-clock/ethereum-alarm-clock/blob/4955bb490c45e4aa9d5cecf44c8793710c3bee23/networks/1.0.0-rc.1/mainnet/mainnet.info#L13
+
+## Integration using `eac.js-lib`
+
+[`eac.js-lib`](https://github.com/ethereum-alarm-clock/eac.js-lib) is the wrapper js library for easier protocol usage. An example DApp application using this library can be found here [eac-ico-starter](https://github.com/chronologic/eac-ico-starter)
