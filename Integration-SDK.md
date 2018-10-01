@@ -4,7 +4,7 @@ Ethereum Alarm Clock is a permission-less scheduling protocol that can be implem
 
 ## Minimal integration for scheduling
 
-The minimal integration consist requires use of 3 functions and is focused only on scheduling part.
+The minimal integration consist requires use of 3 functions and is focused only on the scheduling part.
 
 ### Definitions
 
