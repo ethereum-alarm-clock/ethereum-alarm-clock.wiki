@@ -1,5 +1,9 @@
 # Frequently Asked Questions
 
+## What are the requirements for a TimeNode?
+
+## How can I run a TimeNode?
+
 ## When using the browser DAPP do I need to keep the browser/computer running?
 
 Yes, you will need to keep the browser/computer running as long as you want to claim transactions.
