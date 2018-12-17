@@ -31,7 +31,7 @@ Now, we can install [@ethereum-alarm-clock/lib](https://github.com/ethereum-alar
 
 7. `npm i --save @ethereum-alarm-clock/lib moment`
 
-We also need a local blockchain network, where we can test our application. We're going to use [ganache-cli](https://github.com/trufflesuite/ganache-cli) for that. Ganache CLI will let us run a local test Ethereum network.	
+We also need a local blockchain network, where we can test our application. We're going to use [ganache-cli](https://github.com/trufflesuite/ganache-cli) for that. Ganache CLI will let us run a local test Ethereum network. Make sure you install `ganache-cli` at least version 6.1.0, which introduced support for WebSockets.	
 
 8. `npm i -g ganache-cli`
 
