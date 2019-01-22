@@ -2,6 +2,8 @@
 
 This tutorial will let you schedule your first transaction on local blockchain network using [@ethereum-alarm-clock/lib](https://github.com/ethereum-alarm-clock/lib).
 
+[If you prefer video version of this tutorial, click here.](https://youtu.be/DY0QYDQG4lw)
+
 You need to use **NodeJS version 8** and **NPM version 6** when following this tutorial.
 
 ## 1. Initialize new project directory
